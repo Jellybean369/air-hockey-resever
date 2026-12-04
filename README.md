@@ -17,6 +17,8 @@ Making a Air Hockey game for the M:Bit
 > 
 > https://github.com/Jellybean369/air-hockey-source
 
+> Open the original page at [https://jellybean369.github.io/pong-comsept/](https://jellybean369.github.io/pong-comsept/)
+
 ## Use as Extension
 
 This repository can be added as an **extension** in MakeCode.
